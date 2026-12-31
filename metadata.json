@@ -1,0 +1,6 @@
+{
+  "name": "Pastel MindMatch",
+  "description": "A minimal pastel memory matching game with smooth 3D card flips, difficulty modes, combo scoring, and Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
